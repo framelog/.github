@@ -6,8 +6,6 @@
   </picture>
 
   <p><strong>The social way to track movies and TV shows.</strong></p>
-
-  [framelog.app](https://framelog.app) · [Instagram](https://instagram.com/getframelog)
 </div>
 
 ---
